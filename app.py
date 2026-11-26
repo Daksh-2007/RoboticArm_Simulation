@@ -211,7 +211,7 @@ class ArmApp:
 
 
 def main():
-    app = ArmApp()  # keep a reference so the widgets stay responsive
+    app = ArmApp()
     plt.show()
 
 
